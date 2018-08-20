@@ -4,5 +4,5 @@
 
 Upcoming Releases:
 * HTML5 for ISCD Users
-* Tableau
+* [Tableau](https://github.com/mrbenning/MedCompass/wiki/Tableau-Release)
 * CMS-Net (EPDST)
